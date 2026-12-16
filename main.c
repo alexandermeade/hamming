@@ -1,15 +1,16 @@
 #include <stdio.h>
 #include <stdint.h>
 #include "./util.c"
+#include "include/util.h"
 
 int main() {
-    uint8_t letter = 'C'; 
-    print_byte(&letter);
-    int p = parity_bit(&letter);
-    printf("parity: %d\n", p);
-    set_parity_bit(&letter);
-    print_byte(&letter);
-    p = parity_bit(&letter);
-    printf("parity: %d\n", p);
+    uint8_t letter1 = 0b10101;
+    uint8_t letter2 = 0b11010;
+
+    uint8_t letter3 = sum_mod_2(&letter1, &letter2);
+
+    print_byte(&letter1);
+    print_byte(&letter2);
+    print_byte(&letter3);
     return 0;
 }

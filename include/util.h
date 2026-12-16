@@ -13,4 +13,5 @@ void set_parity_bit(uint8_t *byte);
 
 void print_byte(uint8_t *byte);
 
+uint8_t get_content(uint8_t *byte);
 #endif
