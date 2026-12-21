@@ -2,6 +2,9 @@
 #include <stdint.h>
 #include "./util.c"
 #include "include/util.h"
+#include "include/vector.h"
+
+Vector_define(uint8_t)
 
 int main() {
     uint8_t letter1 = 0b10101;

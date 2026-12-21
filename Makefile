@@ -2,7 +2,7 @@
 .PHONY: build clean run
 
 build: 
-	gcc ./main.c -o ./build/main
+	gcc ./src/main.c -o ./build/main
 clean: 
 	rm -rf ./build/*
 run: 
