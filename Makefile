@@ -1,8 +1,10 @@
 
 .PHONY: build clean run
 
+SRC=./src/*.c
+
 build: 
-	gcc ./src/main.c -o ./build/main
+	gcc $(SRC) -o ./build/main
 clean: 
 	rm -rf ./build/*
 run: 

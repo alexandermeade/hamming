@@ -1,5 +1,7 @@
 #include "./include/util.h"
 
+//defined for Z^8_2
+
 int index_bit(uint8_t *byte, int bit_index) {
     return (*byte >> bit_index) & 1;
 }
@@ -31,12 +33,8 @@ uint8_t get_content(uint8_t *byte) {
 }
 
 uint8_t sum_mod_2(uint8_t *byte1, uint8_t *byte2) {
-    uint8_t result = 0; 
-    for (int i = 0; i < 8; i++) {
-        result |= ((((*byte1 >> i) & 1) ^ ((*byte2 >> i) & 1)) & 1) << i;
-    }
+    return *byte1 ^ *byte2;
 }
-
 
 //counts number of 1 bit's in a Z_2^8 word
 //doubles as hamming distance from d(byte, (0000 0000)_2)
